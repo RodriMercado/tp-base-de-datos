@@ -1,2 +1,2 @@
 # tp-base-de-datos
-Trabajo practico Introducción a base de datos
+Base de datos que se asemeja a las inscripciones de materias y finales del sistema SIU Guarani
